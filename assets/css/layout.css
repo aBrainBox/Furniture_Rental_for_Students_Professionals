@@ -52,6 +52,21 @@ body {
   margin-bottom: var(--spacing-12);
 }
 
+/* Page Hero (Inner pages) */
+.page-hero {
+  padding-top: 160px !important;
+  padding-bottom: 80px !important;
+  text-align: center;
+  background-color: var(--color-surface-hover);
+}
+
+@media (max-width: 1023px) {
+  .page-hero { padding-top: 140px !important; padding-bottom: 60px !important; }
+}
+@media (max-width: 639px) {
+  .page-hero { padding-top: 120px !important; padding-bottom: 40px !important; }
+}
+
 .section-title h2 {
   font-size: 2.5rem;
   margin-bottom: var(--spacing-2);

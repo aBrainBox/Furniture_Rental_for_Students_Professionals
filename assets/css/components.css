@@ -175,6 +175,18 @@
   height: 100%;
 }
 
+.package-card h3 {
+  min-height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-2);
+}
+
+.package-card p {
+  flex-grow: 1;
+}
+
 .package-card .btn {
   margin-top: auto;
 }

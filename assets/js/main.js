@@ -137,18 +137,16 @@ function initStickyHeader() {
 
 // --- Active Page Highlighting ---
 function highlightActivePage() {
-  const currentPath = window.location.pathname;
+  let currentPath = window.location.pathname;
+  if (currentPath.endsWith('/')) currentPath += 'index.html';
+
   const navLinks = document.querySelectorAll('.nav-links a');
   
   navLinks.forEach(link => {
-    // Basic exact match or matching pathname, ignoring query strings
-    const linkPath = new URL(link.href).pathname;
-    // Special handling for index.html at root
-    if (currentPath === '/' || currentPath.endsWith('index.html')) {
-        if (linkPath.endsWith('index.html') || linkPath === '/') {
-           link.classList.add('active');
-        }
-    } else if (currentPath.includes(linkPath) && linkPath !== '/') {
+    let linkPath = new URL(link.href).pathname;
+    if (linkPath.endsWith('/')) linkPath += 'index.html';
+
+    if (currentPath === linkPath) {
         link.classList.add('active');
     }
   });

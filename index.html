@@ -37,11 +37,11 @@
     .hero-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(90deg, var(--color-bg) 0%, rgba(15, 23, 42, 0.4) 100%);
+      background: linear-gradient(90deg, rgba(248, 250, 252, 0.95) 0%, rgba(248, 250, 252, 0.6) 50%, rgba(248, 250, 252, 0.1) 100%);
     }
 
     [data-theme="dark"] .hero-overlay {
-      background: linear-gradient(90deg, var(--color-bg) 0%, rgba(2, 6, 23, 0.6) 100%);
+      background: linear-gradient(90deg, rgba(2, 6, 23, 0.95) 0%, rgba(2, 6, 23, 0.7) 50%, rgba(2, 6, 23, 0.2) 100%);
     }
 
     .hero-content {
@@ -103,12 +103,16 @@
       background-size: cover;
       background-position: center;
       position: relative;
-      color: #fff;
     }
 
     .why-rent-overlay {
       position: absolute;
       inset: 0;
+      background: var(--color-bg);
+      opacity: 0.85;
+    }
+
+    [data-theme="dark"] .why-rent-overlay {
       background: rgba(15, 23, 42, 0.85);
     }
 
@@ -118,12 +122,10 @@
     }
 
     .info-card {
-      background: rgba(255, 255, 255, 0.1);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      background: var(--color-surface);
       padding: var(--spacing-6);
       border-radius: var(--radius-lg);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      border: 1px solid var(--color-border);
       text-align: center;
     }
 
@@ -135,7 +137,7 @@
     }
 
     .info-card h3 {
-      color: #fff;
+      color: var(--color-heading);
       min-height: 3.5rem;
       display: flex;
       align-items: center;
@@ -176,35 +178,20 @@
 
     /* CTA Section */
     .cta-section {
-      background-color: var(--color-primary);
-      color: var(--color-bg);
+      background-color: var(--color-surface-hover);
+      color: var(--color-text);
       text-align: center;
       padding: var(--spacing-24) 0;
     }
 
     .cta-section h2 {
-      color: var(--color-bg);
-    }
-
-    .cta-section p {
-      color: var(--color-bg);
-      opacity: 0.8;
-      max-width: 600px;
-      margin: 0 auto var(--spacing-8) auto;
-    }
-
-    /* Dark Mode Overrides for CTA */
-    [data-theme="dark"] .cta-section {
-      background-color: var(--color-surface-hover);
-      color: var(--color-text);
-    }
-
-    [data-theme="dark"] .cta-section h2 {
       color: var(--color-heading);
     }
 
-    [data-theme="dark"] .cta-section p {
+    .cta-section p {
       color: var(--color-muted);
+      max-width: 600px;
+      margin: 0 auto var(--spacing-8) auto;
     }
 
     @media (max-width: 768px) {
@@ -378,31 +365,31 @@
     <div class="why-rent-overlay"></div>
     <div class="container why-rent-content">
       <div class="section-title animate fade-up">
-        <h2 style="color:#fff;">Why Rent with RentNest?</h2>
-        <p style="color:#ccc;">Experience the freedom of renting without compromising on quality.</p>
+        <h2>Why Rent with RentNest?</h2>
+        <p>Experience the freedom of renting without compromising on quality.</p>
       </div>
 
       <div class="grid grid-cols-4">
         <div class="info-card animate zoom-in delay-100">
           <i class="ri-money-dollar-circle-line"></i>
           <h3>Huge Savings</h3>
-          <p style="color:#ddd; font-size:0.9rem;">Don't tie up your capital. Renting is a fraction of the cost of
+          <p style="font-size:0.9rem;">Don't tie up your capital. Renting is a fraction of the cost of
             buying.</p>
         </div>
         <div class="info-card animate zoom-in delay-200">
           <i class="ri-refresh-line"></i>
           <h3>Easy Swaps</h3>
-          <p style="color:#ddd; font-size:0.9rem;">Bored of the look? Swap your furniture for something new anytime.</p>
+          <p style="font-size:0.9rem;">Bored of the look? Swap your furniture for something new anytime.</p>
         </div>
         <div class="info-card animate zoom-in delay-300">
           <i class="ri-truck-line"></i>
           <h3>Free Delivery</h3>
-          <p style="color:#ddd; font-size:0.9rem;">We deliver, assemble, and pick up for free. Zero hassle for you.</p>
+          <p style="font-size:0.9rem;">We deliver, assemble, and pick up for free. Zero hassle for you.</p>
         </div>
         <div class="info-card animate zoom-in delay-400">
           <i class="ri-shield-star-line"></i>
           <h3>Quality</h3>
-          <p style="color:#ddd; font-size:0.9rem;">All our furniture is meticulously cleaned and maintained like new.
+          <p style="font-size:0.9rem;">All our furniture is meticulously cleaned and maintained like new.
           </p>
         </div>
       </div>
